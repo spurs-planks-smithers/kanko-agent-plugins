@@ -1,0 +1,8 @@
+{
+  "name": "kanko",
+  "version": "0.1.0",
+  "description": "Load the prompt and screenshots from your latest ended Kanko round in Devin Local",
+  "homepage": "https://getkanko.com/",
+  "license": "MIT",
+  "platforms": ["local"]
+}
